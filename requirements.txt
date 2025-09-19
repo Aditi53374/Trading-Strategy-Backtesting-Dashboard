@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+matplotlib
+yfinance
+SQLAlchemy 
+openpyxl
+fpdf 
